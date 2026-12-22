@@ -1,0 +1,28 @@
+{
+  "date": "2025-12-22",
+  "deployed_at": "2026-12-22T12:46:54Z",
+  "page_url": "https://donnmaldonado.github.io/circulation/",
+  "run_url": "https://github.com/donnmaldonado/circulation/actions/runs/51060694502",
+  "built_from": "fc8c439f0007e583d92225a1d8149c99ec52360d",
+  "day": {
+    "date": "2025-12-22",
+    "weekday": "Monday",
+    "raw_trips": 68650,
+    "raw_trips_note": "trips with started_at on this date (NYC local), before cleaning",
+    "clean_trips": 67177,
+    "dropped": {
+      "short": 0,
+      "long": 73,
+      "null_station": 251,
+      "round_trip": 1149
+    },
+    "dropped_note": "each trip counted once, under the first rule it fails in the order listed",
+    "source_months": [
+      "2025-12"
+    ],
+    "source_months_note": "Citi Bike monthly files read (split by end time); the next month is included only when the day is the last of its month",
+    "station_coords_month": "2025-12",
+    "unique_pairs": 50391,
+    "stations": 2171
+  }
+}
